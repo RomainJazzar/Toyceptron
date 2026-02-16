@@ -252,15 +252,8 @@ Sortie finale du réseau: [0.5457207975862838, 0.47815410411312166]
 
 ##  Auteur
 
-**[Ton Prénom Nom]**  
-La Plateforme - Promotion [Année]
+Romain Jazzar 
+Et
+Tom Ribero
 
 ---
-
-##  Licence
-
-Projet éducatif - La Plateforme
-
----
-
-**Note importante :** Ce projet utilise volontairement des listes Python plutôt que numpy. C'est moins performant mais plus pédagogique pour comprendre les mécanismes internes.
